@@ -22870,5 +22870,605 @@
  "https://news.google.com/rss/articles/CBMiSkFVX3lxTE82eXdMcDNwaTR0NW1EbzBsZC0tUFpHZGVIZ2FhUHdxN3hxaW5pTG55VjhXbHNjRURCR1N3UGw2S2FuR1NPWkszekZn?oc=5": {
   "url": "https://www.nasa.gov/get-involved/",
   "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNaWR4SC1XMndBLTc5TUtnWTF1U3FwdHB0SF9SMzVOS3dfd3dES1VoOC1fYUk1OHYxdlFaaElCTnRrbE5mcGF6OXJvbUdLMVY4aFRaNXJrbTJnVkVtTGI4R1ZWSGtWNmhUb2o3UTd6cW9wSWJvTDc4ZDY4RUZZcEVfb2tFdTU1MkdjNWVmdTM3cXVBZDlCVFRxYWp1TUdVY01Fb3pPUHJXRGRISjQ4dVloTFdVUG45VjRPZFg4WlV4SDBQWmN6Z3hHUzBwYms4N084T2htTTctX096TFpnZElLRkt3dTdJdXppQzRNZm4yc3J5N051Zi1WajZMSF8?oc=5": {
+  "url": "https://gov.ca.gov/2026/12/21/governor-newsom-delivers-californias-biggest-year-ever-for-clean-energy-8000-megawatts-added-as-pollution-falls-and-the-economy-grows",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZFRpbGdRc1czLWFLRTVjN0JwS05RaU4tVmw4Y0xfZnV3SjlQVllNSDd5emoyV29IQWlDSERJZlAwaDRzSEVEV3ppWkRyWFZULTY1TXFZNjNEUEZDT2JKQ3pUdFBhSm4tamJZNnpBTDdIemM0b3FsZzFZaExYQktDU0pHOTIyUUFDZG54VlpQNGhlcHozRGs0Um5IUHVOTFROR2hvV3ZpUS1DYXFmZlRHZ2d6alg0WG8?oc=5": {
+  "url": "https://bloomberg.com/opinion/articles/2026-12-21/michael-bloomberg-saving-earth-s-water-requires-climate-action",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8zRV9tNUpNU1VtNjFiWEZsTzlXRGtUa0wyamE5Zm5FQS1ZbEZmcXM2amRURVc0dXpIRE5vRlB0VEFiYlRpa29ZdnBWRXBIYVFrRnN3?oc=5": {
+  "url": "https://e360.yale.edu/digest/ai-emissions",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9UcUxoRU54REh1Uk9RSXo5R01lT0taNE02RkpZVmxhR1hBd3IyMkpvdEZLa204anpaeGp3aUJ5VVNuekR6UjlDc3JCZ0lPSXZ0aXpoa3RIQTNscGg5R184?oc=5": {
+  "url": "https://nature.com/articles/s41467-026-80888-9",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVldhNWh5LW9uTU1td2dWVTBGRjJ2MXVFNVRlSUs1VjZySWswMmQtbFA5MjFobUxyUkxldWJMVFhqZzZRMExmVFk1LTJTdFVlZzJYQ3AyVmZOS1N2eG1yMzdUNVM0ejR6Q1dIYWN4WlRjek9tSGRDSm1aOHRNNEJ6WUs1QnpOb2FHcDJFZk5NaWwzWE9ONDhyUU85Ql82aEszdEg1dVIwNmxCbV9KVlE?oc=5": {
+  "url": "https://seekingalpha.com/news/4685046-the-2027-forecast-looks-to-set-a-new-global-heat-record-after-2026-high",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVXZsR2RzUWw2SFNjYTYtWnhRS0VUUV9MN25FbXRrRWhPdy1TZkhqOVFKS3JUOEFHWXc1bmM5TXhRbzg1elZEX0hFMXhkdWJLWWpHZllmaUQtUWdIR05WSEZha2xoaFBCdjhpak5KVmU5V3ZTbU1ZUjk2N3htQnV4VXRlOE9NalVHcU9BeA?oc=5": {
+  "url": "https://1news.co.nz/2026/12/21/monster-el-nino-fuels-wildfire-risk-in-mackenzie",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQaEYzdmtjbWRuU2Fhb3pLQmZieGlKUGFDOWtBWFRFUDZSVFNrX3BGTTVwaG52THQ3eUdWai1rMnRPSnZNb05ZTUpRajVwYkRxUzlKMDJELUZRRTV1dkMyUllQVWZHbGZ3WXZmS1JKWnVNUmRNQkw4Sk5mODNWRFFUTWRzNGlFR2ZaSXhjbDh2UWNjREZIeHRYZkVMcEZMbEd2OFp3MFlJN3V2bUVSbS1LamNLRVFiZWYxSTc5VDVpbmdpbXgyUzY3V1hpc1BOWVAyWXlsdThySHdRZU1JZHpvQXFjb1RaQ3BoZ2JITU5NaTl0bFFjb1UwVHIxWE4wTGlMaERQQ2tQbG0?oc=5": {
+  "url": "https://m.dailyhunt.in/news/india/english/down+to+earth-epaper-dearth/un+loss+and+damage+fund+approves+836+million+for+climatehit+countries+far+short+of+demand-newsid-n737421271",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQ1JJVk56SHI3OE1Ob0hKcVBPVW1ZM3ZUVldDOVN4ZGZMMkhrRm9DTTdGZG1ZRWRocGRBYVZyTkhZNVgyT2tOTFJkTVRoX0JLMWp5b0xsUzlLYmtFcmY1N1FiTmxUTUpzTEtDUERWRzlZdWlFdW05SU1heUhTcW0yWGs0NWV2ZVlvQmhmaEpScEh5cnhLajdCSFdkNXhQZUtlU3cySndvX2Q1VzViaTBMZWdwb1ZjRzQ?oc=5": {
+  "url": "https://latimes.com/california/story/2026-12-21/californias-storms-supercharged-by-off-charts-ocean-temperatures",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVEhVUG9HYUlkdmJnRW00RXNoVDBxeEx2LUNranJWWmZWQ2xNZ21hVmdzaFV6UzVoTHl3cHhUbjhKYm5uWGYzMjNDbVQtLU8zaTJGYTN2UzNmbk5LQkVjNjV1MTB2MG9wVjFRR3lzVkhUNzNkQUVRRUZCaFFVUVJNLU11a2I4MW5ydzNjYTRuQ0dUSGVMX20ya2VwdHl1bmU2OVBtWFhaODI4bFQ3U0poZWdUQkI4bDNYa2lN?oc=5": {
+  "url": "https://news.ssbcrack.com/ancient-greenland-sediment-reveals-ice-free-conditions-during-summers-4-7c-warmer-than-today",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMirgFBVV95cUxORE9UOFZ2UmlRd2tXNmtNclRXWTItbGJsaURJczhKTjhiWkYwQW9BWDJZWmtqUUxvMkw1NWxITUdiVDVyeFZUdFgzUmppWXY2QnUwZ0pwamJkWWxWT0REdHdSYzNSdVk4X0FPUGRLdlIzRVpUMzZoNUdrT21DcjNFTTZhcHFBeGF0bVV1QXdrTmswMlJEWkNTX0pyOWVVR3NyVnV6NDdIUzFzczRxbUE?oc=5": {
+  "url": "https://esgtoday.com/dutch-supreme-court-advisors-back-rejection-of-mandatory-emissions-target-for-shell",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMicEFVX3lxTE5DYXNyaU9CSFdLQWxBSnBBakUyQ1JZQXhVN1JNZTNJWk55V0ljR2M5cldoeHFCYy1tcjR6SHJ0OWRfaG5pV1ZGb1p3cHFaZ2RFRTZSZ3E1czQ2b2dFWHhGbm1aVVppSTJZSXlBR3dwNkU?oc=5": {
+  "url": "https://esgnews.com/canada-2030-emissions-projection-un-report",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWEdPcGJ4LXFzektIYWpiZG9JeGVpRnMyRlhWMGEwbGxqeFZyU1lsVmpnOHRTY3gyRWV2cHFkRkVCN0NaeWRQV0JJWERYWVZfejVRQ0dkRHB4WGM3OFQybmEzWUpuMHpvbGZOSjlyREY3a3lTMmRUQlZ5OTQtMU9maExLVnc?oc=5": {
+  "url": "https://ft.com/content/7c31aa7f-32fc-499b-b81a-7deeeb57137e?syn-25a6b1a6=1",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBhcHhmdTJSd1Q2ZW9IOWwxbkRWRS1EYXFxN2hzejdueFprQ3NOenFWdTZncFV3TW5qUXdDMXZwOEcyTmR2TjNoRHZpQ2thSlN3TVhB?oc=5": {
+  "url": "https://pukmedia.com/EN/Details/83826",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUnZJbHhFMWlucXRvd3laSW1FMW1WQk9KLXBLNFJHekMxbjRhV2M1VnFTRl9jd0FxUmRHRWhPTWc2MjdCYWxFTXVqLUdKZVRhWjRpbnkxd0NVbXNpdzFfVVUyZ0YyQmU1Ylp1X0d0QzlkaVF5TXdiblJrbDU0amhXY1pqZkN6c2VyYVdnSE5FQ05jLTczYzVQUGNxMXdHVVF3ZWxxWklCMnA0LXRYZ1lBU9IBrwFBVV95cUxPM0sxRk9UN3pURm90bU9wbW9yNG02b2hQUTBlZE9vTUU0c05VakEzcGNuWjdMc3l3d0EzZHJ0REM4U3k0OVBvZlRnaHFtdU1FODJEcVZ0aVRsRC03RTRUZS1GZ2VHTEVaUXJ4Q2FPSDBibW9qWjgwcFdST3Exd0dGYkd1LVZwNVFmdUNpN1B6OXNnTnlQaGVMMGxIRUZlNi1maTJOSG11ak9WR1Zfbi1j?oc=5": {
+  "url": "https://unn.ua/en/news/eu-countries-fail-to-agree-on-rules-to-support-the-automotive-industry-and-cut-emissions",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWGhVNXJXZnhOQjMzZUItVmxFLXNGaWNFT3NfZFdpUWlVcVlKRDM3UHhjQ3dRSU5Da3VfV3Z5YlMzeXpxTV9Kb3g4YTlleENqVnhKcjRiM2hCZUtOVnFmWTZrVUhEcUVEYnVfamtBWHdZdHFKS1dnNVkzNGItcEpvV2FXQU16TWNIeFFwQmR5VWJ6eUJrdkFocGFVSU5aZnk0WVhTUHlxSHBQQmNidVJsSFduMGF2RHdqOG1lZWJB?oc=5": {
+  "url": "https://karlobag.eu/en/technology/eu-delays-decision-on-the-2035-combustion-engine-ban-as-talks-on-car-emissions-r-vlxdc",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMilwFBVV95cUxOV21IUGdVM2hubDBsd004cl8xMGRsTjlfTEowRDFPOXF0cHprM251SnR4WFVvODRQZ2VLUGFBdEdsalFBTTFxYmRRZ3BvajJDM0FGcWFoRjhFTlVTX04tTjh6MkNwcE5kWlRxT253MlZHR09xUGcteTNQUmpEcGhmNFAtUnRYdFdKdXYybjJMSTRFRjZoZVdF?oc=5": {
+  "url": "https://ess-news.com/2026/12/21/uk-government-pauses-grid-connection-offers-beyond-2030",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMingFBVV95cUxPaVJJdGRwMV90bkxKSXNYQVNxWWVYODU2N2owUjNyd0RfU2l3RGF3aEl6MGJad0FRaHBwSHNQemM4THF2a1NsUUhwUkV6UGNoenR2OV9lMktCWFdkSnRTeXZ1S2pOTl9YMXRhVTlfQUxHcFZXS2J3QlRrZ0pmbmVxTHFNSmNNN1YtYm1DTWFnUEJqYklVYkhQNjlpVF9oZw?oc=5": {
+  "url": "https://energynews.pro/en/britain-freezes-second-phase-grid-connection-offers-in-its-gate-2-queue",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYlAtcENqeUxmUEFnZGx0T0NRRnRhV2pPMjYwaHRSYi0xRFdmSExyM29DY1F2NGtSbFpxOHpyNHk4Q1EwY0l3dE5rODdBU2FxSlVVUGRvaVB0OVVIbldoUWVBVWsyX1h2UzY1amN3NjN4YW5zNnI4c0RTWjBtOHFHX1huRjQ0RkxiSlZLVFF4Ym5xOUU?oc=5": {
+  "url": "https://asianews.network/climate-change-expected-to-drive-mass-coral-bleaching-worldwide",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdzNiei1NN3NhUzNMRTlrS0pDYW8zT0M2cWNqRTlZNWxrblF2X2Nsd3RQSm5FMVVHTFRraDNjYndkY1VuOExTVWYwTTY4RkFvSEdya3BZMXdoemsxLUR3b1VBODhTb09idkw2YkVBZk9hTXdkcnQ4WmduMzM2bnVnclpBTDBKNGtlcXM0TzdkV3RkMHA2ZWNoVUxObmRLQnJhdHdsOVZRZWpkS0FYR3ZBcFU3SVlJeEVWQklB?oc=5": {
+  "url": "https://bloomberg.com/news/newsletters/2026-12-21/china-s-winning-from-a-green-tech-export-boom-that-trump-rejected",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSU1WMXZYTUJDQjAzcHd4VlJNcnNST0FqdHRUZjViZ2FqUW43eDRSUmQ0aHZ4QWpUbHQ0UGlWUjBicnJRYUE2djE4cElzTFp3RExxVkk1eEppYUk1eENPbTlCWE5tNmswOGRmcVItOFZ6S00tZVJBTWlKdkFDaVRYLTdrUTh1cEM0eG1MQnRfSjFrV3lyYm5DTEp6ang3eEQ20gGmAUFVX3lxTFBuTUE3UXJXQVo1WmtjVnlyV3VURGEycnFydm9UUklrTF9uVTdrZVd2SFdLSmlnSXNUemx2NWFZQmpkTS1lRktkeFV2eHA0am94eXhPUkZXUHUyLTZ5Q1c1Rk1heGpFb3p6UnBOWnZhZzYydFk3ak1PdGs1REZfWmNwRjNPUWF4VFRhQjJVZXltT0xTMjdnYnhITUowZ1d1VGdpYlIzRXc?oc=5": {
+  "url": "https://thehill.com/policy/energy-environment/6295456-nvidia-lutnick-climate-change-united-nations",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSzhadjRmZ0dlaGJVZl9TSWpsOHlHX2d5QUNka2FxR192eFZIZFh3UHp3ckNMZzVCcUJ5U1kyMko1b0c4dFVuX1ZfbFFfamt1eDg4SFZFZjBGamhDWlQ3cnQxRE9RdnBPWFd5MVJ1QVV4NDhZM2NaRkxDSGhVa21xWXJDcFY1WTBnQ1RhQjdjZEtkeTY3aXIxVHYtbDd3bTdPQzRvVnV5NnM?oc=5": {
+  "url": "https://environewsnigeria.com/transforming-global-land-use-could-halve-time-above-1-5c-warming-study",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xNXRVV3JIQTluN053YUdpR3RDYk44NGVKbFVtM1N5ZUJtSUk5dkNCbG1aQV95LVNWNUNqLTRLZ2VZbjA2MERXbXE5QUR2cExNei1CRGJOcUlBNEZSbHNvMnhqODBlaW5PZVcwcjFLUGxKaUpLMjdnY2tqSQ?oc=5": {
+  "url": "https://see.news/antarctic-ice-shelves-face-critical-warming-thresholds",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1TRHI0SlpUU2tLUUUySDM4elhXQWlwNmlER0FLMFBxS3EzWWwxNU1WQzN5STVHYUkybXE0eXpLc1hDLW5jOWphOHh0M2xocVNYeXcyRDRTdTZkSDdMenRj?oc=5": {
+  "url": "https://nature.com/articles/s41598-026-84672-z",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYjFDdUpIWDVfS1d1TFdTQ0dvUXJkNzRFZld6dmh0QmN2LXYxd0ltWlZWSjJnb3pabk1HUndmRGpEYVA4S185U2lHeTVpenVKWDlDcEktOXRaUm9pT1pMQ3BZNE5rNmRwZmdvR1AydTNHZnBudU9WZ0NvUV9RS2RBLXF1YWx6UzRJS0NiVll1X2ZNR3dmLUl4V0pwZmw4bTMtTkR3UldqSVY?oc=5": {
+  "url": "https://oedigital.com/news/545232-dutch-supreme-court-adviser-backs-shell-on-emissions-target-dispute",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTlVjOU5MSlQ2am42UmFSYVBoSVg5ZUtEQ0dwOEVKRHRzUG5lTUVjSUtZNzVtMlp3S3E4NTVRRnR2bU1QamgzLTFiQVplVFpmNWN6Rk9UUVRKUGJxZ0ZwZWF3eTBoV3g3Tjd5YS1Vby1mRktQQjF1TGlaTHVmRGs4TmFiZEdXUmo1TjBMblZteDFOcmZJWUhEdURCQ2lzcnItSjFIZ2xsVWNNRmc?oc=5": {
+  "url": "https://abc.net.au/news/2026-12-22/national-weather-wrap-high-fire-danger-south-east-heatwave/107525070",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPLUE0NmV1WWx2cmNTMWk2S2lsOWoyeEJablJERVA2LTdBdXdnRUNYV200bVBYUFdSbnN5MmpxdE1lSEhTVDB0ZXVNYmp1b3g3SGg0RDYwLUU2SFlxNU9SNWdFcm9URFpFdlB5amMycVNzV2dYQ2JrM2lPQmwwOWtHTDM2b0doMThhbnBqOGhNUTc5MExRU0s0VEVodTBzenNLQ1J0aWY0QlRHZw?oc=5": {
+  "url": "https://cityu.edu.hk/en/see/outreach/news-center/prof-xueke-li-examines-jet-stream-waves-and-dry-soils",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMixwFBVV95cUxQN3dxNGZUWUFaS1B3bll0em5nallSTzV3NEVSUktDdTV6VWp2b1BrRXI2anFrb0dMdWQ5eDJOWVVfOFZ3S1ZFNzN5TTZNSFRjMzlUeWJqaUdkRWNuRi1BMC1ab0RJLVBaRkYyXzZ1ekxzUFVjaGszWjYyYm1NZ0lPbG1mUWNSWC1YbjY2ZTFwWmFWSEVFQmxhb2pYQTFlamNzZTFwREllZWNPT3pPOFJoVnEwM2JQYW9zX3ZOZTJoRzZvS0RUdUVF?oc=5": {
+  "url": "https://advancedsciencenews.com/ecosystems-face-greater-risk-during-marine-heatwave-and-ocean-acidification-compound-events",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRXdoSEtHUjdGQTRpMUtVeW11VXljbUZUNVVJVl83VW9jX2NtQ0ZOUXhtVWF2NnkxLW9ySW9nbGxTOThDUEc3Q1h0V2lkejhpdkF0dURFSnctUHFXdEJZaWRWWUhOY2Vubk1zSFR2b1RsZDBpMV9oNGxIcG81eDZJRWN0N2w?oc=5": {
+  "url": "https://aol.com/articles/oregon-supreme-court-justice-steps-033228000.html",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMidkFVX3lxTE5zdnZXLVhXTGdHOUFVaXRldmpoMThHVVJJcXVxajBWVUdPYmctN3hBYnNvTVRVVTdmeWFjV2daMjRRNDFabllDVjJPRkFMQzk4dGgwVFJyNFlFUEFRbWNvVHNwX0pKOE80R3BPRzdtbkRRVHU0TlE?oc=5": {
+  "url": "https://mx.ibtimes.com/colombia-wildfire-alerts-municipalities-7852",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMijgFBVV95cUxOM2VnZkxDVy10T1Jyd0I1cnZPYVdxVWp0N1k2VzZZS2toU1JiZEVnV0dqMzI2eVA5T3RxR1ltU2E4VmQxZFR3STZtbUVxV2RMS0l3d1NLZVNZLWt5YjUwMWNfLTBZd3lHRm5BNFMwNkFfWm00UFhPQVZDWkRNdlc4bGNuZV94M1h4VEhvcFRn?oc=5": {
+  "url": "https://thecooldown.com/outdoors/pacific-islands-drought-emergency-children-risk",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVXczbW0xTTNfUUVMcnUtWjdQby1vSW12ZEIySDFQX0EySm14QUdmcXJVc09jRXVwQVpxZ2IwdlpMT0g2Tk5DSkxpYl8wWG54X1h6a3FfekNSWW1WdFhvTTlRQjc3ZnU3TTVTdm9LcHFObjhBTUFjWnp4ZnA3X0M1N3RJYTl5Q200b1M1M3EwdC1qY0ZOR2ZYa3ZuWUpzY1RwV1BiWTJOVS1tUktTSnliSU5ETGhkTUl0dDJ4LTJPbw?oc=5": {
+  "url": "https://eastcoast.fm/news/wicklow-news/report-shows-climate-change-directly-linked-to-wicklows-storm-chandra-flooding",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNN29VZWc5djVWZHpXb19qLXVybGlid294d1ltWDY3Qkx0SGdBcTV6UXhIb2pGdTBNUmJQNnI1NkRSSDJZeWN3aUp6cXp3NHVtWE14VHpYemduVHVJUjVra0ZhVTdnRE5vRzhfb2trVy1qNUh3aUJTOXUtOXItRTZ4THZJX19URmtTMjhaM0V1cGFvTThla2g2UmkzMG5xdVBZMVlYZWFoYjdpSzQ?oc=5": {
+  "url": "https://nationalgeographic.com/environment/article/el-nino-king-tide-floods-waves-west-california-coast",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSzhYRjRHYXo1RW9tamF0WTl0V2ItQzk2SWJPZlQxQjFPQXpZaFdod0pPX2JkbVpUY3ZDeWJjOFpKbGtNNF9ncnlaeC1DRnFjcVUwWXd1cjhPd2xYdTRFY2c3X0pUMnQ1ODQyNHpNb0NKVTZTZG5CXzFjdzV3ajBTYk9MbXFHdVFaRzJULU5vSXc4UXpDWHlpNWhaMDlyNWs?oc=5": {
+  "url": "https://deltares.nl/en/news/new-sea-level-monitor-confirms-that-sea-level-rise-is-accelerating",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMingFBVV95cUxOY2lNeUpuX1FZYVJESjllaWtRREZQRmlKUXJaeHlMTEpMZ1ludFdEQnZBTGtMT1hzZjNfTk92QmtIekRzbW85T29NdVp1NzVuWXUzcHU2dHB3ZTkxbkwza0pfeUVNM2dmNU9SUHhJWUhMeWV5UTdXX0FLSmhndFVwY1ZYY1VXNjJabDVxdWV2NjJrekFwTkVYTVpOS0hsZw?oc=5": {
+  "url": "https://datacenterdynamics.com/en/news/nvidia-withdraws-from-sbti-carbon-emission-initiative",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbDg0U3h2ckJtalY5NktKanhRSnk3SDYzNlJJQVo2WjhEY2xnRGp0bnZsanhEbnFITGp1QmpwV1lTcDZPUi15RUN4Vm9uWl9NM0VfMjcxaXF1QWYzVF96c1NqSUc2cU5Pa1pFU1hXWkJOVF9NcnhQWFR6dmhDdnpVZ2hMdUZEOVE5Smp5X2lUcjhsSDBPT3B3U0NhZzVERHlnTVF0VWtIbmVzVUV1SnY1bVljWTQ?oc=5": {
+  "url": "https://bloomberg.com/news/articles/2026-12-21/ai-boom-threatens-us-cuts-in-greenhouse-gas-emissions-bnef-says",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaGxhUlV2cFZNWU5hVUZwemNEZWg3ZGpkS0FsZkJFejlqaE1tOV8zWGpQalZNTV9PSGdUQUR3NnZXVnY5MG03czhhclRHYmxnS242b0JETE1uSk43bXlNX0tMdG16UkxqWG5pT1JQZ0FzLU5HdXlQNl9OMTZudlBnbjRhNTNpRXZNWUpHT09FbTVYakhMUXc?oc=5": {
+  "url": "https://abqjournal.com/business/new-mexico-tightens-the-screws-on-methane-leaks/3184958",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNkJrdll5ZGt5SEJaUWM1akV4Q0NtLW4tMlF6RHFQUV96dVM2YlVnRkEwXzNXMm5JZFVmMkIwckoyckp6aVlEWXB3RXdmSlBTcVFpT083akVIZWtQYmhzNHlsaXBHX1J2MjU4eFV0R3ZxTmZzV1VKeXNSTkR3clpEbmhicXJpWFFGUVN0RTdOQkXSAZABQVVfeXFMUHpRbWlwSTM5NlRpd1N6cWJ2T2ZEa0FPVHVSUXNjWWd2U0h4cFJYVldPRDZ2LVQ2TXNELW9pVHkzSUVNQ1psOHNHM19CWm4zS1ZQZGlidVAwQmZ1cUYySmNEQUVwYVY3VGxPYXBva0tEMW4tT2h0QmJtU3liUTg5MHBvY1Q3RmtLUXYwOHMwZ1RZ?oc=5": {
+  "url": "https://miamiherald.com/news/local/environment/climate-change/article318605506.html",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZUVvMlQ2LWRTLTdZeUkxWFBUNjJ5RlBLc2pYeVlDMS11WGx4ZjBtak1uT0FGalVUSXl0dmZkZTdPcXZobnRVb0hhYnVTOUZpd2ZZWTEzd0hVejNQWVp0LWk2M2xUa19ERHo5dEsxd3JHeW9nQk82Q2VsVVZQSGpUQk1vN01wT3J2dm9qS2trY21oekxRSjZkVkpiQ0dDei04Y2ZCbzFIRVVoQjRwemVHYdIBrAFBVV95cUxQckloMkFKa3R2ZmZHaUFydlV6eXV0eG9zTzhvRXMzQl9McFpIWjFpNVBTbV9hVVJrUzJpTXpNcG9zSTBiNUdQY1habWE2NnNsY3VmWDAzSlNzaS1LZ1VnaDRwSkp1UHAwei1MZy1tWU8xVExybTZRU2NDVmlRaUVGbmZzd294VmJZTVVLdzZ5S2ZSNE9GRFlfOHJoODJnQnBIc0d4dkNLMWhwcjFD?oc=5": {
+  "url": "https://thenews.com.pk/latest/1428546-carney-faces-climate-backlash-over-2026-rollbacks-amid-us-tariff-push",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQ0R4X19fSVJxUkRibVBsOTdJbHV1T2pDY3Z6SU5ObnJPdzFUOTBGdjIxcEFCVU5lSzFsdHRQMVNyT2dZQ2FZQ0FPblV0QVlWVmItdzNWSXdxOTh1cDIzd0lnX2ttVFVKUFVEUmFVTUxBMFZqdG9pT1hHR3RaWkJCVnBUOGxVTWRoQ01HdHgxUFBhYURydEJuZjZ2RG9DU3VUSV9zYlUyTUhHSUYzZXlkdlZCVQ?oc=5": {
+  "url": "https://jurist.org/news/2026/12/un-expert-says-australia-must-assess-climate-impacts-of-oil-and-gas-projects",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSVNrSDRXZjdRdGRKa1dSR3pna0cwSFhuSml0R2w0RExGMWJUekNoWHVsT0J3RW15NlFMT0ktWGFTc3Y2Y0NiMl83dGN2OEx6RXNoRDZtZHFuSHVaZlM3b2FXVktaT1J2SWN2bFZiS0pyUFJTeGRvYndkNEc0emVPamFITDZjYmtCdzQ4V013?oc=5": {
+  "url": "https://thecable.ng/cop31s-climate-finance-shortfall-raises-the-stakes-for-cop32",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVkRXLTRmTXgxTmsyRmUyLUhCTGU4SG1PZVk2eldjV0NLRjlYTERYT2ExeFc3d1VwZTJ4Y052MXRKV3V6Y0p2bFNlaUl6cXdVMi15dEg4eVJxZmdWR0hTSTlfaHhnNXRTSHBBWWtjT1F5VG5yRllfdmx3VWsxWEpDMjBGcTVodVEwSHpr0gGQAUFVX3lxTFBGUTNtcXNPMmotd3ZZVEFiSDFIZ2tHdlBXU0laYm5oMlhjWWpZZXUyY0dQWFY1dDIzXzdXaUpvd2xJcU1wTVdoSUEzeEMtOXp6OHA0b2dJX0phUkRwYUdrQm5OT2RwS25IRGdLTlhqNnNRM3JodzZJeEQ4MGZsb2VMY3V6dXVtcjhYdlJGOGJfUw?oc=5": {
+  "url": "https://dhakatribune.com/opinion/longform/428133/understanding-why-cop31-failed",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1oeHNrOXhHUXdRbHRENkVubmpjZUEtX01Lem10ODVYeUxwcW1xdzRBQWNLT2VLVFlFVHFPc094d3VxdzZrcDNTaDhiSWE5bE5PYnRXSGRXcm83RFd0cDZB0gFsQVVfeXFMTzVOX2FvcGhWVWlqYTVTOVVOcG43Qk02UFZ6NDFQb3hKYUlrVXI3SmoyRHpEWExPVXM5WUg3V2VKTTBLUXN3OWJxREluaFFQRm5LT2FiZjY3dTRLWHBpYVV5ZVRfSW5JMm5sOC14?oc=5": {
+  "url": "https://en.prothomalo.com/opinion/op-ed/d4wo619vuv",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbGJYdm9wLUFSTzl0eENPQ0xmTHpIcmU1dTYzX1lMZHVkdV9uMWUwMk1JMXJfeVNBRnhmcTFiVHZ1a3FTR2JlaTcxX21oVTNhRGhnaFIyU3c4X21BYjVWQWlTb0hIeHdra0YtWDNfLWdPdW1ocDFfNXZkVGtxaVNsUHAta0JsdC03eEdDMHItWEU1RmFBY1lMQ3VvOHhQWmVvSTNtdVhlNEI?oc=5": {
+  "url": "https://renewablesnow.com/news/eu-renewable-energy-share-climbs-to-26-6-percent-in-2025-eurostat-1307179",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMifkFVX3lxTE1lRmh5cFBsSnpvRlZtaTlNSi14V0Fzamg5WURaWDBqUVBZTXdMZmxxTFFZM015NVZiMi12SWx2TFo3c28tLTF0QnBSN2VTSzNOVlVidTZVZGQ3cXRjSGJScUFydWhISlFlWXphODMtbjdweUt1SVd2OGhyRDhpUQ?oc=5": {
+  "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261221-1",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeXlaT3VpbFp6cWZaRWVGc3ZJVTQyMV9kZE9SOVk1V2Vmbjc3WTFXUlVQbkZabVE1clNYY1h6WDBQaTF0X2lTNk9sYlh1M0d5S2lDT19LNDZvQU50ejg1Q0V5MUVXQ0lRcWg0Yk9XYy1pTG1Uc1owR2duWElUZ2xjU2M1TEducEZqVThwaGRqWEZ5NU9zSDdUbzRrTm5iZEp6c0ZWa0Rsbw?oc=5": {
+  "url": "https://renewablesnow.com/news/solar-leads-spains-power-mix-in-2026-renewables-hit-55-6-percent-1307170",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZDdQRXdmcndYUjdYRWZxV2VVT05iRFBLdDJNd3JadnptUGx2RElXRTZVdi0tLWc1VUY5ODhJN1RmV3B1YzBxZjJxejNsLWtORGFsV19iRWdDMmFGc0cyaG5meUJVc2x1eG4yNHV4dzlPSFZXeEl5LVdOcFpiRUswb3pB?oc=5": {
+  "url": "https://richardkatz.substack.com/p/where-its-cheaper-to-build-new-renewables",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMivAFBVV95cUxOa0w3cWdyMS1KcjRpb29OZHBnTUhoajJqN3VhNWFRcDZCUzh3c3JQNi0wVC1NZHRjdlJGSUxXMGdFb1B3RnBzbGMwZ1l3NU5FZlNpREVyZU9QcVoxbzNBbWlGTTlzckpGV0JwMkgySnB3NWROY05OTjJ0Y0t2NGxQMnY3WDcwTjF5TlM1UE1PSV9McGk1blV4eEJQeEhfeTRiZ252RmZNcWZ5VnVRSzRrX3hVUkUtM0lTaGs4OA?oc=5": {
+  "url": "https://pv-magazine-india.com/2026/12/21/u-s-energy-storage-deploys-record-6-7-gw-in-q3-outlook-tops-231-gw-by-2031",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQk5ZTUpvNDhDMFBFWUJpVXpVRTgzZ19ZRDlqRXZfOXJUeGI4b3U4RnlnUW1ZOWRSdWo3dEl0MXNKTlBXR3R4czNUX0k0ZUpIVlJRelJTN3RTVDdzYjRRTnh0ZjNIWmNteGoyMXdyV1NFbHZrVnVaY3pXblc4c2FnbUQ5aldtczhDVGppbkprOHVLX3hqUElKN2xlUkJfcTg?oc=5": {
+  "url": "https://eletric-vehicles.com/general/eu-pushes-2035-car-co2-rule-and-made-in-europe-law-into-2027",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMifkFVX3lxTE5pTmJZMEp2TnQ5RDJpZkhsb3NKMDZ3U3gtVDQ3TzZmdVRWT3RMUUhyLXpSR3pSTExaVjhmSFhVcUhYcDFhWmI2dnQxQXlyNHBoMGFXTGFLYXZtWGRwZEZrNjJZaHBTeUNJc3lmX1Y1bXQzWHJuT0doaEc4V3ZpQQ?oc=5": {
+  "url": "https://impakter.com/epa-weakens-pollutants-rules-on-heavy-duty-vehicles",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRTJWRU9XQ3I5U3VRMnJldmdVMk5EUnY1RHFnczdqQlVlWGJkZ0IwdERpNkxIVkNCQVV0MjIxdXd1TG9JREZzZGt5ZDBMazFKcC1JaHZGdW1KQlBWTnU3WExCa2lGX3RNS1I1R0RKSnFLcWFrRUVhRHdNM3pRZ3pzM1ZKOFZTeW5vWkpCUlJPSjhfcUJzMXVjN0N5SXQ3ZDdIYlVZ?oc=5": {
+  "url": "https://table.media/en/europe/news/iaa-and-co2-fleet-emissions-limits-france-and-italy-remain-at-odds",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMUNEeHg1OGlzaG5SYjFtMnotcDFhYno0eGRZOUgtaFpzWGRXZTFEZWRFLUpCdmpnelRhVmFSTW1YX1I5Q244aUI0aHM3OHB6NWpIS0QtV0ZyU0F4bjEwbWhsZ0EwTEhtbWpyT056TTc2VHljeFZPa2JIanlGR1BRSHhFcTRQd2Q3YVhFR0lWd0pZai1oeE9sa29rdDNnbDVXM0p3Yk5pOVFURDUxeWdnaEpVMmUzOXZ0Nzl6NGFYQUtnY3h6SWc?oc=5": {
+  "url": "https://energy-storage.news/turkiye-made-energy-storage-the-price-of-grid-access-heres-what-four-years-of-data-since-shows",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYktoMVU2QTZmNFpSaVN5RDZlSDU5WDRqSzNSZHFGQzhfQW1OSDRzNFhpU2JPVzFTMjBycm95T3RGYVdQMW04UkMyU2JjQ1FpOEdESV9kQ0lVX2h2NFhRa2ZKUENKVzMwb0hPSlFfMXd4OThVLVZoMDRjLXRlcGlQWGd1QllvUmI3c0NndGE3TTFOVXdNOEhNNENYVjNNVVE?oc=5": {
+  "url": "https://merics.org/en/comment/plan-power-packs-china-moves-cement-its-dominance-battery-technology",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRjlhcDQzRThObFUzeGloVjJwMXkxRUE1c21FZHpILXhERlpfTnZ2US1ub1ZPaDA3NUthMGxSaUhUN1RhMUlWY3hGNDB5aVU0aTBXT04xMWlKTFBTSE40SlFWQ001dER0MVp4ZDN5X2ZqandCWXJMRDV5ZUN6Vks0VEZYUkQteXp1b1d2d0pqbjJmVGdsSDJSb2tDY2hJeEdma3JJX0xCdk5FcFROSmI5VVUxYlByU1VJMTZseUFocjc0WHNDeDU5THRaSzF2dms?oc=5": {
+  "url": "https://legal500.com/intelligence/sweden/environment/cop31-oceans-nature-and-land-use-gain-ground-in-climate-policy-and-investment",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMibEFVX3lxTE9oUmN1OGk5TmphOWFSaDRaeW5GdDlUT3ZseEJydGFlSG1MZk0ydzBMZE1Ga09VdEhNVnpzVTVHMHhQQ1dNQzZZdm52Um93MTVGVjNLSnkwT194SnFiX1ZiVGZnc3ZRUFFmcEJ3cQ?oc=5": {
+  "url": "https://esgnews.com/vodafone-net-zero-ruling-duh-dusseldorf",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWG5UNDJDM184aWQyN0lhamlFMjNtaS0yMkFTVVgxdmdzVVJqWDFXb0xVUkltWnJLWU5NQmpSTnE2SldyVHV5TW5QZmNzdV9jai0xR01GckJqNy04dkVRV05zdG9nVGdkU1hCcV90eEhuRjdQY056dnpZT3Z0czB6Tm9rSmhDRWFLVXpfR29CZHk4eS04QXNMUQ?oc=5": {
+  "url": "https://sundayworld.co.za/news/fifth-mass-coral-bleaching-event-forecast-amid-strong-el-nino",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTVY4RG9RSUhleFl3akh5dElVQ3ZpX2NwRUw2S2VIOVN4dndfWUZpdXBGMmFzMUctbDBMVG1xWEkxM0R6ZGpCU3dPMG92d2NCTzQ5VWNDWFlXbnpwTkhiRkNIcGRWSDdJOEtxd04xbGZtUjN5ZlhFME1WQXlWQ1hVU01hNnBaZWJaTjdFMDFsZ1ZGTFZuUi0zQVRhOU9aVVNnWEx2d1ZyVFR3VEhYcEE?oc=5": {
+  "url": "https://bloomberg.com/news/articles/2026-12-21/h-m-pulls-out-of-600-million-textile-recycling-partnership",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMirgFBVV95cUxNYnpzcG1idTBPWDNZNTFpdDVmUFpYV3VaR1lEOWxOYkZwcXZNaUQ2SGdtMzA0bktLUndSOXg5ZTBqMWFxa1NsNUZwZ1E4U3J1NVVSOTBkclNTcUhJUHRRMkRNNHdFWGN6M0RKRkdUV3pzNjUycFBQcFFtNU93NXJNdWFpU3ptZ3RtaVFIVGQwWGMyN3pwMU5qQnZicEtiYmt4cFltRU80dDA3TmMwZGc?oc=5": {
+  "url": "https://marylandmatters.org/2026/12/21/climate-change-made-thanksgiving-noreaster-flooding-worse-experts-say",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZkpuaDJ6a0duTUZSWnRjSExqR1FSa0FaejJROUVheUdKRTRYdUlTNjlMREZKZllxdHp2ZTVGZUpJa181ZGxvZ0t5YnZ4d3hRSzdCd3pVODM2UGtEb1UzVnY0WTJDMjBJR1M5SGw0QU0tbGczLW5EYndJMFZqMlNUeTZPUW5MLThLQTNyM20xcmVVLXkySlhsY3lZTHN4QjNPTXc?oc=5": {
+  "url": "https://scidev.net/global/news/latin-america-must-see-climate-change-as-a-health-problem-report",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVkh4RW14VThObzVyUWs3MjhKc0VuTHFEV0JkYnh5cWdlZ0ZsMXVnZWhuX3hmcHJyUzVHV2VPWUotQmEwVUV3Vm55c3YxdHhVYXFqeExVMExMWnRpbk03ZFpWQ1NuZW5aQ1Z2NklNZlBHdXc3NGM5Z2xFTGlFeFdqS2NQNGFUYTlhRG1IaXc1YmxfcVhCZVBhYlBabEtia2dVRWZvc202OA?oc=5": {
+  "url": "https://smdp.com/supervisors-seek-recommendations-to-make-la-county-buildings-more-energy-efficient",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMidEFVX3lxTE5UdlhlUEhZWFY5RVVHSzFmcTBqRHA3SC1GLUk3alR1eEZhdUQyc21Pd05GVW5oT3VIckxVdGV0elVjZDY5YzRMNDh2WXJNWVR3MzEzS0NBM1c3RUN0SW1mc25ZeHl6VC1Cd000R3ViOXZkS1Nv?oc=5": {
+  "url": "https://hbr.org/2026/12/when-green-means-cheaper-faster-and-better",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5mRnBkb09PSHptQnRlZzJYcExGSlg2OGdPTFJBdTM0T2dtdEs4X0IzSjZpUzJqdkxTZWtEamVfY2wxR3RtVmJaMGpxM0pUN3UwZzFhTlJkT1VwdFdVRnlj?oc=5": {
+  "url": "https://nature.com/articles/s41467-026-81346-2",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMikgFBVV95cUxNY0dsZ2pwbHZ0YWxlNFJCV3FmOUhaU29sQlVrVUxCYXYybUYydE1wMEpxVkpXNnFPVFRveVhCVjlHNGtVNTMybFhTQnVYYmVGamE0NkQ4d1VqZjNIYTlGX2x5OS0zZnk1UFByenF3b1REaDRkSGZQTjQySTNHa0JXWFJKZjNGRkp4SlVlcUxVSzZJZw?oc=5": {
+  "url": "https://lse.ac.uk/granthaminstitute/news/tackling-misinformation-about-energy-bills",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTWpSNWRLLWdldDVpQWdqNERYcjJkRl9kUkxYNWVNeGk5bXl1emsycmxHb29IT1FLLTBxcEt1YXRCeWFaOTA5UlFVVkIxX0FUUFd6MmhUaW0ya0V4UFF6SFUzV0tnWXJxUXZIbG9KQU9Nd25rZGx0T1NXamwzMkJkMzh4UdIBiAFBVV95cUxQZ1hTdHNHV1FSRzNxZjRHdXpqMEc0MzJEcVVMXy1Jb0c4SW9PNEowVExITlNvUVEwOG54ZHI2Q21ham1nMDI3Yzd0eVdreVZJZm1tUVVjV3VWTEtma2JZX0ZWb1ZlTG1fdmZGbXVhMUltdDg2b21rSngzZWtpUzRhU2NHSDZpRVZl?oc=5": {
+  "url": "https://theprint.in/environment/climate-models-global-warming-rivers/3132800",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0zbERxVVU0U2hwNHU4Y2RRb2x4WURWUjZuTVQ0ZW5aUFltVmJsaHllTXZMUUhwY1VuSzNsVGV3cjNaXzVNZzI2TA?oc=5": {
+  "url": "https://un.org/es/node/251139",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMia0FVX3lxTE9QYXZ5TTVYUEJoV2RhS185Y1RzNlRWSHR1Q1BHQ1B3Q1JMWmVwUFlETXB6LVZXOTQ3RmF5ak10d2Z3anJwSE9pYkwzbnNxZldGaVJnR2g4VHVSekFhcFVwMzRBdjhFQnI0LVR3?oc=5": {
+  "url": "https://sierraclub.org/sierra/super-el-nino-winter-here",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZVlpTjBfcUxid3NUQl9RTXZESmdhUFZkZkNSRE9QU0JPRUM3YmtvNFU5dHZmODV5czBtb016MU55TFd5dDZpRWpmdzVBZmhMT2FhN3gyY2x2cVh0SVRweFFOdXpVSGMyLXl2d05jdmRvT0w3bE50dW9PTFJSbThxMmZwVWRLWnJEbjkzemJVMnFtZXVKTFVYT1psOExSaDkwSGFoWFh3?oc=5": {
+  "url": "https://sustainabilityonline.net/news/rapidly-strengthening-el-nino-expected-to-persist-well-into-2027",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMif0FVX3lxTFAyTXdhdVpVal82SXotSloyc2lLLUwwbWxxdXg0WHJ2Z3g0YlhzczNZUmppR2I2SHQwamJ6Q3YzYlgzTXVDSDU0V2dkRGhJUHQtYzNwQ1ktYXpuak94NTJvcEticWQ2eDFxRmlRQW1LZ1AxMURCSHVYVnpyVDFkUms?oc=5": {
+  "url": "https://tickernews.co/catastrophic-warnings-as-heatwave-meets-gusty-winds",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0tZmd3cGpPc1p4YzVueTE2YzJKUkhvbGk4NjBnR2EwdTVuNWxWVDBDc21FOFJLcEYydjd4a0RxX0tpdGFCVi02QVJjQTNhY3J3aC1JSmNVNks1cDNiRWs0Q3V3?oc=5": {
+  "url": "https://nationthailand.com/sustaination/40074863",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNTFiXzNGT3VoR2J2UkxFVUJHWWdvWEM3X1UwT2NNSGQ3ZWlNY1NsR3pFMmwtWUNOVVUyRFBDUFh3a0tHbkFWazNybXlsVzdOVkZ2d2lrVjIxcVFoM1VHLVdyRXRPRm1rMmp4Zi1tV3g2OTBvMXRuRmF5VUhyV2FVS3h2TkxWVlQyMnl2djBDelN5Um5FdUNwdTZ5Yw?oc=5": {
+  "url": "https://cpr.org/2026/12/21/xcel-power-shut-off-high-wildfire-risk-boulder-jefferson-county",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNEdRM1V2SjZDRnl5c0tGODlXT2tSY0YtS2lHbnRkbHNxR3o0emNHaW1jTkhfMU5NblluTGREbFdXNHp1Zk9zWXhsUzFRZ0N0cFpIblEzeWFJMjU5RnN6Y3h1MGx2d25PQUUzR09EM2RwWE9Rdi1DbUZTa3p5Q3dCeHpkQkpxRmc2NjYyRl9oSkNmdnQ3em5KblZtX0RyNXI5ekpwMmJ3?oc=5": {
+  "url": "https://programbusiness.com/news/ibhs-finds-gaps-in-wildfire-resistant-building-codes-across-13-states",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMivwFBVV95cUxNODF1M044ZEUxbjFyOEFxa1RrQUFNQmVCaW5ndTc5ajhlWVpZSkxraUZzMWxENmxlRk8wUkRVYTNQQUUzR0p2V1djczkxQXlYeG9mYWhheEZ3Mi1HZjNrRUp5ci1VNjJfYkdSSlFfRG5EU3FrYjFyejhES3I2VC1WMEl3UW5Ja1pMemc4Y29pb2Nybkc1aWVCcS1heHR6Wmtqcy1Ic0FJNXZNSE91N0tCc0ZJXzh4YzgxZWpQQ004Zw?oc=5": {
+  "url": "https://boulderreportinglab.org/2026/12/20/xcel-confirms-power-shutoffs-in-boulder-county-monday-as-wildfire-danger-rises",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMiygFBVV95cUxQenVpRFEwNjVwNlhxRkVTeVowX0pTVFo5cWxMN2FFd3NCLWxnSTRDQmFaUFRBQ0NTZTdlenBfM1dUXzFEQ25ZMTRjQXI1NWQxV3BSUE50eVNpMU5sNm4tYmd1a1RZU2FkUXRNU2RsRzlDVlBoT3JtVHZIOEMzVU45OTdOYXVfQVotQVhROFp5S3ZhV3c3bXJOYXRPU0laTm1NMXo4RW43NjlGelFMcTVBVDdkWldVT0c5SnA3Nm5DRGtxeklpZmlTZTNn?oc=5": {
+  "url": "https://azluminaria.org/2026/12/21/uncharted-territory-super-el-nino-may-bring-record-rain-to-arizona-but-it-wont-fix-the-drought",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMVBNWWZ2Unh1bU5TOVNKY2x1bGJoTzZaa0lFMkVWTVZjcDhJY19PYlRTWHFqMWNIYi1UVlBET0gxTjhFQUFDNVZMaml6Vjc0cGZmMURxcFBOeWpOdE54Yko2ckRwSnRPYVNFV3V4U2VKY1lZaGpvYWZSREY3MzV4Z09CR0FxeVA1b2djbTg4dGVtcXlpVUdBLTRqVEh0OEUwNzJiZktQbEw?oc=5": {
+  "url": "https://fastcompany.com/91661707/fiji-bottled-water-exports-us-el-nino-drought-crisis-pacific-islands",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTmZ4eWViWHRkM1lmemRtWUVDa3RoN2l4T3RLLWtVUnBYZjR4X0RUT3k1VmdOM1Y2TklPODhXUGJjVmV4OGdOSWJxdUYxd2sxWHVKa1BmZmtIbGJLQzNsaGx2Uk9wWWlxOHdfQzRvb2JWRFhjWUppMUpmM19USzFCaU40TTVrLURNMFJpQVFrOV8xeExfb0tzVFhqYmV2ZWhyc0NSNDRnZzBENnlrOU1EdmNVU3Fwdw?oc=5": {
+  "url": "https://newsbreak.com/news/5082842515320-climate-change-made-thanksgiving-nor-easter-flooding-worse-experts-say",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZ2xwNm5iV3lGT0U0ZWdnbmIzdTBlclVkX3RrNlFtc1o3bDhoNTJVTHBMcXo4cDZ6R1NNU0NnZzlUT0htWlRoUXBjUlI4blVCd2VZcUNWT20wUHA0WE1CbUgzQUdMaXBGeENidXg2TGMwTWdKRDBlUlczdEhYNHI0NzNxRzBReTdaTm5qWUc1NmU5Z2xRS0M1ckU2WE0?oc=5": {
+  "url": "https://worldatlas.com/oceans/the-us-coastal-towns-where-homes-are-falling-into-the-sea.html",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdUpoWGo5WVppYVVlS0hyeHZkS3huSzF5eTFTM21qYjZRODFHTThzUWFEMld5c3U5aEFZRC00SG9La2lpdnRNWXJ4Rk9zaVBXV1pHNVR0clRYTHJ1ZktzWjVnSHpUbjRicEx1cjNRZWxFNThWSXV6bmJVbUNHUG5zZVpGaE14Y1ltRklUN21jTFpjMEU?oc=5": {
+  "url": "https://techround.co.uk/tech/why-are-scientists-sending-robots-under-greenlands-glaciers",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMVROc0JkTk9STWdXSzh2cDQtZU8yUnN5dDQ2U0N6MzN2UFdIdS1VMFNGTFhER21nYWdGNzFTOFlqSkhGYzhMZW5YcTE1YTFKT0kybjU3dmZLbXYtbTR1RnpnT25zWU8xUzRzQ3h3OU92UTI3ek11NFEzcUVNc1pMUEhoZk5hbjN2d2otakY2aExGSXVmUExFMnhUZHVsQmdGX3fSAacBQVVfeXFMTXdkTWhsTlljUkd6dFRWSGc3bHVjdGI5ZWZZTjBYbWE4WVBqYTV2U05tVTNxZnBrUDIyMEszZ2Z3d2FOaW1xLXQtaFdvZUlseHRhbDJEZkUtUnZnbW1qb1hwRE1DRlBwbGlCZUJiWnJTRUdFNVJyTUpEaDdTTzlGSng0NUo1eDJDLW1JUlZHaEE0dG05WEtCS3FTTUhyZGdOQjB5OVZzekk?oc=5": {
+  "url": "https://aljazeera.com/news/2026/12/21/death-toll-rises-to-19-in-ecuador-floods-linked-to-el-nino",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZGxMNm40MHJqci1ZQzc4b3ExbEJlaUE2bzRxM3E1OFFNWWF3bGJIMGpPanpKa0xsQVFWYWczck0tN2xCZ0UyZEVrNGJzd0xRMTdmUDBURXNraW5XYXgzWE16QlhKektDU1RiOFlacXRCMm83ODV5T0dHUnR4QkkwME1qRzRJYW5FU1VfXzJFc1NPWE5RRjNKLTNYWURTM0NROHc?oc=5": {
+  "url": "https://ctpublic.org/2026-12-21/el-nino-flooding-raises-a-tough-question-should-communities-move",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQVU0ajRHd1FiUUlfX1QyZFAyMWM1a1B6WERDeXU1d0lNTjNUT2NSY3U0U3h4UjMwZTlYOFdFZlVscDF5OFVyWkNBQXo1TktIZmVzVjJwei01T3hYc0gzS2dBXzUxbndrWldlbUpxd3FlbGZDSzBFVW9SZ2tLdXVBXzg0WGJjQQ?oc=5": {
+  "url": "https://latintimes.com/ecuador-san-vicente-flood-mudslide-death-toll-603160",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMif0FVX3lxTE81dnVxOTFyNUlRRWstMTZfN1RpazcxemYzSEhYSEpldS00b0QtU2JCN0VqZkhCWFNoX05Mb1puV29kd3RYajNyMTAyT1UyTjlrbzNGSHhtcG1oVTk5OEFUNjlVUFA4ZEJ4ZkhFT1pvMkZCZXVqQ3lyWEh3NVNxMjQ?oc=5": {
+  "url": "https://energycommerce.house.gov/news/documentsingle.aspx?DocumentID=17473",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRHVrMmt5RncwZ2N0eG1acmtEQmt6Q0FOeUUtLW1Gc2lObmFYVXZEaml3azZwdjZmZEVlZGNnXzJWYlVVNGFVaV9GWDdHdnp2cGVrOGFmQnR6X1dnSWEzaWZ3Ql9fNjA5SWt4Z2JuNHNUaVd2cURlc3ZrR1QyNFU4Q1R1VUk4eGpuOHlWTTJQdGhEMG1rak9LTmRCQVF5QlNBbDlZbWFmODF0TVl0MF9FclVkX2pCcjhOZTlfc2J5NA?oc=5": {
+  "url": "https://bloomberg.com/news/features/2026-12-21/brazilian-rice-paddy-is-testbed-for-google-s-biggest-carbon-removal-bet",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbEJKUlVNME1tWV9UVWVEWlA1b2trNDM4M19nOHdnOGpoZWFxa2VmRUNvWnNIUnMyRXNsdmE1RFRNZnduQ0QzeG02S2xQYW1GTENhaFVSa1ZxOXFTQUl1QjNINzVDWlQxVlRRc3E3dWRpRmRIRHp1eGdIYVdHU01fd2NWZi1JNEt4REV2S2tzT2xZTE00czRPdXVHOVBxYllWT2JrMWxka0FDZw?oc=5": {
+  "url": "https://bioengineer.org/model-projects-37-82-billion-tonnes-of-co%E2%82%82-mitigation-from-concrete-waste",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMk5JWll1RGVfZmdNeE85NGl0dmhjZVA1RE1nVlpLMmNFTzNuaGUxbFNFbTB1TTN6N1VPcnEzbE96N2RYLXdmQmR4RUxONEY3TWhoTFlIRUIwSG1CMDdBVWFYam5uTUlKNHVNeHRzNjQ1WVJmbWVLUWVCRkg5emxUSklfMmYxMWJ3MDZpWWxuT3ZsT0xzNkFWYg?oc=5": {
+  "url": "https://news.cornell.edu/stories/2026/12/biochar-surprises-reducing-wetland-methane-emissions",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSDBuUEhVNFdwOFo0T1V2WlFUQXFWbjBaVkNQdHp5dVVLUXhDVE92ZkRHS21nVEhMa3R5c2pDTFctdllFYTZPS3JtRjJTOURJSWpxMkhiSDkxazBFNHdzdHhwM1BNbFo0N0lVdzJXUzBaREpsSUdld2Nrdm9CQ1hicWV3c0FDZ1FHODhIdkZHb0dKYi10OVl6TzZmVENvNTh0NGlmRENOX2dOckU?oc=5": {
+  "url": "https://fingerlakes1.com/2026/12/21/cornell-researchers-cut-methane-emissions-63-in-wetland-soil-tests",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSG9ONjBsS1g4U1dEN2o5NW1TU2dJZGplZWdvQ1poeTlLcnM4T3VLLThrOWIwdS14dTQwUzFLdm4ybzV3TUt3cVhobHVPVG16QkI3RjNObUhlVk9HTHBOazY5cE1pZ0VPWFdMOE1rOW1oZnY0bkRLakJnMFp1dzF6dll0R1FnZFZfQnJjRGVwb2hGb2VrZXNkRl9ldlZRM3hTTzl4a2ZsRzVqeDR0T1hF?oc=5": {
+  "url": "https://kiowacountypress.net/content/new-mexico-regulators-unanimously-approve-methane-leak-monitoring-program",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZkNDWHRwS2RmM01WSTlTSzFNczVacUlZMHVPX3Ayb2oxMlQ5UDZWa2xBSHp5QkNSaXJIMm1VY0hoTWNuNFlzamVNZ1hmajFIUmNsOHhBcWowNmlESUJHbG1lR2FMX21JZ0tLT1h2NG5saHRadGVub2x2RXhtS0JYbjNfLVFud3NL?oc=5": {
+  "url": "https://climateaction.org/news/fires-not-fossil-fuels-drove-the-2024-co-surge",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMickFVX3lxTFB6Umg3RDY1QkJ3OUtCZFdKNTFGQUtQVXhUVl9YQTByU0ZVeDN4R3dNT1ZMTzZZSGFfaGdvSmFmQVRVcXBncWtUVTVSbGJtQkptWUVkTHZ5b3pwckpIYzhxS3pUX2NoOXA4TUhzYnhHbU1mZw?oc=5": {
+  "url": "https://juancole.com/2026/12/climate-previously-studies.html",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMic0FVX3lxTFA5Z09BOFl3N3MwY3NsQ1U0VUM1eW42UVRocWVwc2Z2Mk9pVTJOVFRCRlRNZXN0NVp6MzVTUHZQMDdLMDRHcWEtamtJWnZ2VVNXaXpwWlk4MFJOdzdBOUhDOWNfcjBmSFFqYkk3YlNDaVhibzQ?oc=5": {
+  "url": "https://theclimatewatch.com/what-did-cop31-mean-for-human-health",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMif0FVX3lxTE9rRVlnVkQxNUYxeWNjWlJJc3ZBb1h4Zk1ha3lhajVJVmNMSUtUbUszRkN2MFJEQW5iMFhwdWp5YmpBdXJUZ2R4QUp0a2R2Rll0ZXdwX0FaYkNJMFFRMFlNcjZydkhwVU52bXVIQi1pRmVKOVNkSnJ6UGw1cUdvdzA?oc=5": {
+  "url": "https://canadiandimension.com/articles/view/carneys-climate-rhetoric-burns",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMilAFBVV95cUxOX3REOVNQaEJmdGU2Wk4yRzRjbUxuNUFnajV5MGNIeXlkZXFVX2doQlYySGsxTS1pa2RGTkYxZnZjSWo5anZKczBfN2RwVDV0Zjg1SU8zLVA3OGphZklFX2JNSWxzNkNnUlRmejFGQ084b21FS1lZMnBySU9mRGhyb05XYmVoY0RGcTBMdENFSkV1d3JF?oc=5": {
+  "url": "https://kathmandupost.com/columns/2026/12/20/great-power-rivalry-is-killing-climate-action",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMiswFBVV95cUxQV19KM0QxRlJ3M0s5N2F6dFFDUVdjQ3JXc3R1ZXE0VHpiTHI0ZGNNT0tYT1MtOTNuOThGTVBtRWxHdUxUTHVIVmI4ZDdzd1hpVUJTWUZHaWwzRjVxRDA0ZFhFUEVycWpuMDVMVmc3dGczQzV2Wkh5Ymp0Y1F3Um56VEJXOWI5RUFqZ3BGem5zN3JxSi1FOFJKVldRb2NRclJ5eE5pcU9PYmpXc2hoZE1FcktWcw?oc=5": {
+  "url": "https://utilitydive.com/news/states-will-decide-if-americans-benefit-from-baajas-clean-energy-promise/876267",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMingFBVV95cUxPVjk0cFphaFVIX1lSZzdIbkM2YlBFYl9VOWVrbzh2VVFhNkc0VzFvbU1tV3JQVzl6ekVZd0wxQkpYeVZmUTBpYlR5MHpXcktVcHVheWhNU2tCSnhZbHd5aWRaWTFyRnNVWmdUY3R2SDBiNUxJQVNtWTlZZEVXQU5heURKbm4zTzVHLTB6cUNWcjdfc0hLY0FlZThNdVgyUQ?oc=5": {
+  "url": "https://pv-magazine.com/2026/12/21/bolivia-establishes-renewable-energy-and-storage-auctions",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMilwFBVV95cUxOT085ZzNYdVBxTW0wVG1yZWRYRTU2MjJ2VjROVjdXSlBjVXM5WDZoaDNiTEo1Z1BUQUZweHJBSHlFZ1FjbS1fb2p2TjlFaXhfWF9BZ0IzU3U1YkpGOFBsYXZ6aE1aVDRBWjhfZ3BMWGNlcnlrcXJZanAyVnRvRW1nOEFvdjY2T2tXbzAzNlI4ak5RLTVpcFJB?oc=5": {
+  "url": "https://renewableenergymagazine.com/storage/r-power-exceeds-1-gw-of-operational-20261221",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNQ1hRMDdHbUZIeUhYY181Sl9sLVVTUEhHY0d2QWt4TEktTXBUTUY2bzdrQlNWc0FFXzYxZVFhQk82bXdsdjJxRzZaUGpTWkFRY256NDg4dGFhNVRPQ2ZVaC02eGdNZ0YtNWFtNm9QUzNrd19Zd3JDN3FJbVBCcURzNkhIQ1A0LWVHT01mLUtqckk3YTBWRzMzZ0VvRms2M0ZYSWZjdUwxZWJQbTYzQmwyWG5kNGhvVkczaGljT3RUTVVQZTRkS3liM0FwVFgzUUhNakJDX0JBNUdTSHp3d0ZPc3VLbVlnOXd6N3c2dDFad0FUcTBVY0c3SWdxZzhldw?oc=5": {
+  "url": "https://energiaestrategica.com/energiaestrategica/en/notes/hasta-un-29-de-curtailment-solar-en-2029-la-incertidumbre-que-amenaza-las-inversiones-renovables-en-brasil",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMimAFBVV95cUxOLTJ3MVdQT3hqekNWenNGWHo2RGFhckhrU0lVX0pwYVJpSlpEWlZqTGt3T3UyQWZKYjVEQUNWaVc4bTlqajMzbXBXLTJ4bGxyV2RnT2tXSGNudGoxMVROcWRJZHZtbVgwSjd6eUJ3aFoyLVlBY1RaT2VnTWVyVURVcTEtUldlVDB6ZVRHczlWRnc5OVQzb3VWWQ?oc=5": {
+  "url": "https://renewableenergymagazine.com/storage/edp-and-met-group-sign-longterm-toll-20261221",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVkNYaTNSdWM3aGtXZ1l2YWh4LW5UWlRNaVhXRXQxSVV1c2VBell0clNuck41R2ZBbVBoaXItZjFqUndGUGpVZnRZdmVydUJSd2swM3VvMEE3R1dvaFJrQmFWTlM2dUFWTFZaN1FhRFhNOUdORXg3NFdSbFZjdGROenBJZWp2azZpUEp1cHlkQ0tuR1Y1QVZ3WFh4NWUwSkZ2TlJtV3NPemxRZw?oc=5": {
+  "url": "https://renewableenergymagazine.com/storage/zelestra-and-bkw-sign-financial-tolling-agreement-20261221",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRDIzMWhPMFBmTGlsdXpoU1pyR0dId2lVbEl3QkdFNXMtV25ic3JzellhRG9rX29GWHdnUHZmZC00Nzd4VXp5dlRNMEVZNDFXNFM5eWpLaVNnTTBpX3NMZmI5dXI4WF9yN3NPS0NUMmJ5QW9XSV82RnZNaEJIdDIyMHdfQjExWXFtZEJLMFBWeW55bVpSeUktbXFNTHo1OE0?oc=5": {
+  "url": "https://mexicobusiness.news/energy/news/france-expands-mexico-energy-transition-loan-us267-million",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbjg2VDJQM0t0R2NvTDZUNkNEd1NHbUhSVTZTTllUSUp5VXlqN3o1LXNqZjRCdjd1bmN1cTNQWEpKbF9oVi1YVFhzRmVLX1I2X3Ntd254eG82WklJQVBCNVBleVdvdzhLN0MyRlA0MHNEOEVjOE11V3pjQnQwS2xJLUk4NllsTFZjc3FUek43aEpGSC1Ed0RhSUE1UVdvYWlrb3c?oc=5": {
+  "url": "https://renewablesnow.com/news/apex-closes-usd-692m-financing-for-texas-solar-michigan-bess-1307111",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMingFBVV95cUxPWS1SZG10N21Fekc5STZKd2NqMXd6VkN6VVdfM0c2UXZZd0tFUGdzQlM4bl9sQ3QyQy1sR1piU2RXeXdCODFwVUxudUhiNU51Mmx1azV0cjFDOVVHSHRsOVhkOWEzc212VTVwY0JvTDdvemtwWDJONlRieFRnVFNOVTdhYXBLOWx0SUstM3dHV2lNQ01QWE44MjJ2c24xZw?oc=5": {
+  "url": "https://renewablesnow.com/news/mol-targets-budapest-geothermal-heat-production-from-2030-1307200",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNS2VTWWsydUk4bUViR3pBM2Z0T3h3bm93V0UtS3dNVWlfY3gzZ3lqQnoxdUtkUmRCRGpzZzBCUFFkVC1CaEd2OFVpQ2sxRVpBTy1mUHdUQVhaNVBQYkFMS2QtbjFfSVhLNURLMm1kQ3ZzQU9UdnA1UWdlenJlaERuMWh3ZVNyNjZoRF9zVHZ5cnBFUklyREpScXVCWHFSOHBvYnBGdE1aVWlXQQ?oc=5": {
+  "url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMikAFBVV95cUxNY2d6TklDalExVEtzWkJwSnRqNmMtdG1hbkxydjhUZ3pQM1Q3T3FhN3dVVFdOLWJYNnBBYlRHUEJVV3FtcnRCdjgwZUg2ZXJsT1N4cWcxZUtXMnQ0VkJaY1JIandjRXo4Z1A4eFNkTDk3ZFFjSnc3bGJ0OERCTE9wckYxYlFJTjNEVUlHOE5BSHk?oc=5": {
+  "url": "https://seia.org/blog/12-stories-that-defined-americas-solar-and-storage-surge-in-2026",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBxVXFuaUJkX2JVWVFqTkZ0anV0b1hxOEd0SngyN19MSHdvTWdjYmE0aEdTMDhyLWVoSGdmd3daUU9Za3BTUnJQUWJ5Szl5anQ0MEluQlh1R0JuNWVubUphRw?oc=5": {
+  "url": "https://azocleantech.com/news.aspx?newsID=36965",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcmF0cE4wVi1YbTVoU21FdEpBWDVTSS1ZSk5lUXg2WldhaU1PNWJYQ3JvZ2RnVHlSREFLbS1MNW5CYXRzVExiZmpyTVowa2lEQnRMTUxkZHZmWUZYS1RuUnB0RWhqeE9FRmNPcDJ4TWJra0xkaFY1MjhNbjJzWk5KRjFzR0ZENUJGQkUwS1I5VVpDN3hvbEVhSlM3OHFxMVJiTndoUXNtbFA0ZWlJakE?oc=5": {
+  "url": "https://sustainableconstruction-now.com/article/571222/renewables-generate-record-share-of-uk-electricity",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQjRkdFJGMTM0eGM2UW9zazZNai12T0ljT1pzaktOUDhFSnIxLXdXcGpHUWVVSk5pUjdZZlVzbHRRaVlYUjZrcHpoNFlMWGhJTkJRNk9ka1k1WTY5WmlLWFNVSjBXSzM5OFV5c2dNMjlvTDVyb1BaTGVfVW1iMzBid2FSM2JrODYtSVhiLUgxV1huSEdDdkk2LW0xX2F6RWVlTmh4N0NOOA?oc=5": {
+  "url": "https://gizmodo.com/the-oil-crisis-is-accelerating-the-worlds-shift-to-evs-just-not-in-the-us-2000854250",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcXJiSnluSW9pTHA0X3pwanJ5N3J5Zk9MMlRfbnNNLTRNYWtfMmN2c3NBc2p4NHVfSjdHWG9EcGgxNzJXeURqakcwNnNheWhPLXhzOWdpcTJDSERaVVhmWVJVckstTDlRWkJxcXh0RlhoNWliVGR2VlhwVG5CdnNYbzhyUHI3MmtxLUQxeVRUNUhBdFpMd0IwUEFIWV94QjlXWnY1WlBlRGpCQTZIczJBNmxOR0p2c2FfN0F3?oc=5": {
+  "url": "https://energy-storage.news/dominican-republic-president-inaugurates-first-battery-storage-project-main-power-grid",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRjl2MWt5RUlRYTBVcFY5TjI5eUVKQURnU3FaMDlwM0V1UDBucVdqRFdNLXlFd1BrYlRBMTdwaklOblRDZ0pqWjlzX2JRVjlOdkU0Q1hUaTNRT2QxT05LNGpLVHpwU2hUemc1c2NKa2VrYzlnbDk1T1A1dWJYemJ0MXc3SkM?oc=5": {
+  "url": "https://taiyangnews.info/storage/germany-battery-storage-additions-double-2026",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWG9uSGFGVFdiTXBVTWU4VnpBelZHU0xFdXZqWTBzbDFPaWZHbDdQQkpkUm1VTXNGczYyZEdBbWJYR2tMVExCWGd0ckY0OFJ2WDk5bEE1WWVuRk50TFhCa0ZyY2lOdkJHN2x0Yi1hRE5tRUJ1NVJaZUZsOGRVbmRxdjZCUFZYMWNHeFhQVlprcFdKa0FvNTNLZg?oc=5": {
+  "url": "https://ess-news.com/2026/12/21/catl-ships-its-first-sodium-ion-storage-systems-in-china",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZ1RsOFBEZ2EwTjRUaXNXdGhLX0lrd2dpcUUzamt2dDRDM3JDMFNXN081c3paZmRpdDUxTGx5bjVZQ2NZbGVZNEhxalBaREhwSFpQNW1HTjZQTFZ3WDA5VmRzOE5adXBDTlMzcTBXQklzRWRPNlJKTTluMW9pTllEMjFlbVQ1SVE?oc=5": {
+  "url": "https://renewablewatch.in/news/new-jersey-approves-810-mw-bess-projects-12932176",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdlJ0YTltYkREaW12NGpBVUZtQjlqMVdidHN1enlmcHU5bkU2WWFLOFB6akxySHdxaW5vbDRodS1ZZXIyUTVSeEl4T1FFOVZCZkFoMVhiOU11LThtYk16RmVISFNicVVKVFlrMkN1cnN5NEdWaF9HNnBMcGFpTTBVQ2tTUHNUYkR1amxGRVFBU2I2Nks1V2VIQ0xyS3VCTFF6WXZvcDdiS1RabXZoVjhodVNR?oc=5": {
+  "url": "https://pv-magazine-australia.com/2026/12/21/miner-targets-86-renewables-with-off-grid-hybrid-energy-system",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaGJtUUUza0ltcjVwY3UtWTE3VzZfRFFnYXpPcTA2Uzd2Y1BlRkptMjN5dzJBY2VYSUQtZC1KbnNHWWtCcmowMFFtMzZ4VTlGNHNFMDlHbXpJOTZPclE1dzlOeEw2eW9COTNoRlVxcWtmVm5fVklLcjR2QV9rQ0loMDNkMEJFbUs3U3NhNnpkbDJ4QVpsUFFQMGZNdFE3VVBsOHBGZHNKRk9iN1lXNGRyMElYQ0ZUc1p5dVd5dkRRV05TOHc?oc=5": {
+  "url": "https://bioenergytimes.com/india-to-accelerate-grid-upgrades-and-energy-storage-projects-in-2027-to-support-renewable-growth",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVFlreU9pMzl2UE9iTlZlNFhXLUdFdGRKR181M2NsWVhuOFlZWG9kLXVsU2JsaXBZaWQ5eWpWbWh3UWk2Q0dMcjl5WjU4dVpScjF0dWUxVUhpZmk5ZF85azFlOTFmQnM5SEdSMXAxVWwzY3g1TExkM3M4dURFU25QZHFSZjI4UjlESmVuTTJabHF5WXVlNjdnTXNNdzVhdWNxYVR3eE9oV05ZWnlKUGhIa0RYdFBudw?oc=5": {
+  "url": "https://africaninsider.com/business/south-africa-gets-major-energy-boost-as-scatec-starts-r2bn-battery-project",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVi0yLTBoVklXNlhvcHFacmp2RGZPTzlfYm9LRzdqLWpRSzc4UkhFakNQblFfaWdGTTlrSURrTHRwWXNjdGwwbk5zenhrTDNtalJobTdnZFNiaVVPVnNJT0xkS0FHdDc1RmZwNHYxbmVIT290d0dWbGV3b1R3YWI0aWttNEtrLS0tb1FPRUV2Nmt0Zw?oc=5": {
+  "url": "https://manufacturingtodayindia.com/geon-supports-10-gwh-bess-installation-at-khavda",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSzFsZzhoQ0FJZm1VOF9xRDlRR25ITUhwMzE2WktCcGhNLUFoY2VKMW9BcGZqckNLWW54RXcwNTRTS1ZXbnYyejhTcEVWVDJ6ZkY5RGxjcWlOUWQ2dHdYd1A5WEFGZGN3YkpYc0d6clZ3ZUJiUE41OHNUUGxUOWh6V0ZqaWxhekQ5MlhBYzA1dkhfNk9s?oc=5": {
+  "url": "https://renewablesnow.com/news/germanys-battery-storage-capacity-surpasses-36-gwh-1307120",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdlRLNEdJVUNmRXJhYW9IQWtYVXFhS3AzejQzLTRhTVpCR2FQTVBPbVd6djc3c0JOeHp2UTVDUmpMb0p6ZEFob0h5LXBZazJzS0Q1QU5kei0tUmlKVnFWUW9LVExXWU5Uc29QR3N3a3pSejZzQjlYdEV3dzFySHIyRGVUTEhNMkhTdmNESDQ5eWN1dHNwckpSRW5WTHFkLVU?oc=5": {
+  "url": "https://ess-news.com/2026/12/21/chile-approves-302-mw-solar-and-battery-project-in-valparaiso",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSFh0ZkJlVW5ubV82OXBpbFFSUENfVElubm83ZTBCWlRCcDdNaUY2QW9FTkNwVEhWVUkzeDYxcW1uTjBoNFN4TEEzRE1VUWhZWTEtam50RHBsNS1iOE14d0taZU1xU3F6UEVMeFY2ZlRmWUNlSE1iai1JejZXYlBqcGZyVldBejJMdll3YkN5emRnaG82WU5EaERybjY0bHhkb05PbWxOUXBLZ1d2ZDN5dG9uWnpUM1FYYkhBb2FIQmtFcHc0blg4Tlp0bmt1Zw?oc=5": {
+  "url": "https://rff.org/publications/reports/industrial-decarbonization-in-washington-state-no-cost-allocations-and-policy-opportunities",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdVBtWDFoNGNEbDV2STd4LUhyMFNXcmR4OWJZbFdjZzV5UTJRQlZ3NDUtbHhpX2dzd1UtT2ZXNVF4a3dENS1GRlphNzhQaEpJMkhvQUxhWUYya2hhc3cxd1dtVDRud3VXZ1ZfQ0RGSzFOcm5ySmR5bG55MWU3ejNCVXllVVFfNG1nb1hoX1NKZUptMmtSNi1yZlJrOElBckZ1amRxQXdHZGtiTnV3dDl2b3UyZ0liYUI0dHNMaUVQaEVMOTQ?oc=5": {
+  "url": "https://ofimagazine.com/news/ebb-study-says-eu-transport-climate-policies-could-lead-to-demand-crisis-for-renewable-fuels",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMizgFBVV95cUxPU3lGbXBNQzNiZ1lORkM5NG5uNnozRTlZd2xGY09fRWZzSFFXVWZZZWdGXzBRdFN3WFVtM3FVd1pWWHIwUFQyblhRZlV3bmFpaXlEQ2laVThpa3hITUFTQVpaMHV1WGNiMHNlZ1NFd3NZN1B5VFZiSnl2OU9kZ05JSVpwMHFHZ0pmcEZ2bmw1VjBvVVJYVlMzUGltTzdhVHZFZ0x2Vm1DcWlUTENiWEZQa2lzT2dldjhLQXNRVFpmT1hXUlpURi12RmNDYnhTUQ?oc=5": {
+  "url": "https://aa.com.tr/en/europe/netherlands-to-strengthen-national-control-over-water-management-to-tackle-climate-challenges/4165893",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWmJ1ZWhOMk8wek8xbmdmQVVRYngxeEdnNzdwSkMxMVM3djVVM3ZrTTZ3aVBWd2d1czlfTFVOU1NUcmxRVlNlS3IxRWJyREtMcDN1VzFFZGVtZzMyWWdRbVRWZFNUSUpQRUZhYmlMWFJGZkNIZUFLbzhuX1lfNUtXd3hBYUs5QXVfd2h0VTJ0VHNpSGd1UXR4aXJyanFGcUJJcWc5TGMwOUVSNWNRTDA3Q29iUFRVekg3OWRZ0gHAAUFVX3lxTE1SQTY5bjJBdnBZaUtxeFJHdHhUbVFMdVduckpSOVpjY0h3ZmVJVVlHeTgxb2VmM1ZVbnJkT1NWQWlPSzVkWkZIUlFlUk0xWG1mNzR2TjBTczBkRFUzMVFubk8tNUUwaG1GNUFFWUV6bVpXVHBUb0Y0SkNaZ3htWk1zUElxekdaaDR0YW5Ya0dIblpseU82T2RzVzM1eTc4eW1MQXc1cDU4M05lNjBRbVdJZXhyNTg3OW9GRjYxaWNtRw?oc=5": {
+  "url": "https://m.economictimes.com/opinion/et-editorial/governments-must-deliver-on-climate-promises/articleshow/136929613.cms",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQa2dpOU1aTUJjUWdlVlNfa2xvOUQzWG9uQ1dwRVNTS1p3NU1sMlNlMEw0MmJzblpuOUl3N0NEcTducnhxU1lxUG1KZnZ2eV91Q0p4ajRISGtJcFU0VWRVenJGWjNNUDFROHBEVDgwU0lQSjJiSEw3N01PTDVhdUx1Y0FSWHVhN2ktMFBXWEdFVVB3bFNBN0hnRGFOaVJmQWZnSllDUTh0azFyY2JMdWZXYWw4MldpZnBVQmxNUlpUNlE4aDA?oc=5": {
+  "url": "https://biologicaldiversity.org/w/news/press-releases/lawsuit-demands-permian-oil-company-clean-up-inactive-wells-2026-12-21",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMickFVX3lxTE9CMUtKTDVrVWFYclBialBXeHhFT2JBUjVrd3psTXNFZHpQeDM2cjA4dFpoVXlPcG1CazVhLXVKS1VIYzZkcGFsOW9wWG9nQUlqTDYzck80Z1FlSGlkTm5yeFNKQkw1WUs2Sm82Y1lYd2JhQQ?oc=5": {
+  "url": "https://esgnews.com/washington-gas-greenwashing-lawsuit-en-banc",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMirgJBVV95cUxNN3BvRTBDZXoxQzRrQ3hLWnBLbWkxMDNkVm5xTXFPWnQxNEppamZfaDBEVlkyLXN2NGhEWXJYbldnejBmU0hBcWFGOHBQRHhlbTlUUWNDa2tFUHJmUUlBckZPOVNhQjk1TlJqZTNYOWZ2ZW4yZmVLdlZjZU1EcHRsb3lOUFJPQnAtNXRfN0YtZ3Y2ZnRKNnlWYVFNX2hUR3RRdFhISmNBMXBfeXlIaXl5NFI2Y0hPLW9JOUExb0FlZXBvMlZPbUl5RGY4a3Y3X3FnRWlKUDhqR1hxS25ERk00b3oya2w2dHota3YzZjc2X1k2bTlpRF8zakdMZjFDMFU2Wm16RWlnSnVvZ0tCSWZKdXl1QV9meE9SX2NzMTJSVnRLZnFEdlNwQUdzZGY3dw?oc=5": {
+  "url": "https://dailycaller.com/2026/12/20/oregon-supreme-court-justice-rebecca-duncan-recuses-multnomah-county-lawsuit-koch-industries-environmental-law-institutes-climate-judiciary-project-activism-impartiality",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMHotU08xOXVER2pJdlZoMnZOTWF3NVBUbHQxR2MtV0kzZGtjYlFBRWdCZngxcVRIeHEyYzVjOEYtRmhLRmt1RHNYTF91X2REV3UwTVZyME9Fa0ljVHdYWHkxbWF4X2tRRjhzSDE2QnY4cFRtcC1jS1RabnpxdlByU1hBTGZQLUNMNFpPcFhWVEZvampu?oc=5": {
+  "url": "https://wired.me/story/scientists-are-rebuilding-maldives-coral-reefs-with-3d-printing",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMiswFBVV95cUxOY3NWZ2lmZEdUemNWNWNXZzFZOHVVUzJaTVpFWTlpZnJmZndBMGp2cmptbjZHTWgzd3J4eTZ1bHJ4TVZYLWhsa21KdzZiNnZmdmZNd2VkbjJjeV9Rd0VqcDFYdmFSbGllX1lwdzR4VXRwVU8zbzNTLTlEdmdZbi0ycE41WVg5cHZTQzVwb1pMNkEyNG5ZR200T2cyNmJmSkRBVXh1cTdWQ3QybmhxQ1RQOEx5NA?oc=5": {
+  "url": "https://bloomberg.com/news/articles/2026-12-21/refinery-attacks-force-russia-to-cut-oil-output-to-23-year-low",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMiekFVX3lxTFBOWG03OU5ncUIzVE1RMWgxRTJwX2RBSmdyLUF5dXBCVzEydFlaZk0zUXhMT1hzY1Z4aC1wMnpEQ2lyZ3NyOURIc1JfQWoxZHVtcUNxOG5zeEY3d0FWcUIwS2xMUUdCQXMyZmFYR2R5YUE5R2NROUZFTS13?oc=5": {
+  "url": "https://iea.org/reports/unlocking-ukraine-s-biomethane-opportunity",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQkNoWDBFQ2dKNmdUOU5xdWdtX0NEYTA3bzlCTzRlUXlNS2ZNRjIyNmxyZjBDU1hydHVkNHVMSVFSa1ptS2hvQmY2LWxObEhuelluSldBcGpMSkx1Um1xOFRyZDkxeXNSSF9hWWVEODBiYnRQRDhsQzNRODI1SGgyTXNKUHBwNUNFQmVSdGVJV2plQXh6aUJ3TjdURl9VZWV6N3A2ZU9qYWlVaXFMRGoweGNDT1lhY2U3SHZvdHNlNWY5U2VTX0RCQUZyZFk?oc=5": {
+  "url": "https://iea.org/files/imports/events/28/14NovTurkAreSustainableUrbanEnergySystemsEssentialforaNewDealonEnergyAccessforAfrica.pdf",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYUhyOUpMLTlQV3NZaC1qOEpTYU5JQjF4eVNpQUJTOGs1bFc4S1JYdkNtUXZfb0RsckdiYkNfcGtwaTNzeUtxY1hpUlI1Ql82WXoyZXJjUUxHT0hjc2dsNFZHV2hJOTAyNWJNbUZabkdXWGp5TzFURkxJRkp4cEYxM0ZDZ19yd2JEZURkdEp5emYtMlI2a2xRQlpuYmdtakZtV0U0bUVlcUhiZw?oc=5": {
+  "url": "https://science.nasa.gov/mission/landsat/filling-the-northern-forest-gap-satellites-reveal-boreal-biomass",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9HMDRjZVFOZzFYbXpjR3VKZ2lka3pJYWVGU2lXc2s4UDZ1Mk1JclFMa004VkppYmFfUXU0N0ZIU0paWlJhbXNSWGttN1NBVzdLeXRza3NvSVpxdS1PRUJF?oc=5": {
+  "url": "https://nature.com/articles/s41558-026-02843-2",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMif0FVX3lxTE0yTy1pQzU3OUVXaklUMmp4TnlCcXcwTzhacDBIY0JtOVF5X1RaVDJLTTlkekhNdkNaS0NmYmNhT1NXVlRLRlFXd3R0OElSWDd3TGt4TDljRU8tUzIyZGljcW5mZ19jVFhVTEx1OVVWOUtQRnZBY1hweE5oaU1xSTA?oc=5": {
+  "url": "https://calmatters.org/politics/2026/12/newsom-legacy-climate-environment",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMimwFBVV95cUxOblNnQXdHOEdtOE9jdEJUR3hNVXRocHBiQlVDLV9qQXlqaS1pZkN4WjBxckl3MmhLZFlCNFpIbzg5aFJPZmE1S1poRDZwYkZlTEN6VnMtcFMycXJkRFVDTXlvLU0yZmsxZGxwVnRGVUxPMHpCNk9RSGREOXFKaGsyTUFtUWlBY281ei1QUmk2cEZDdnBBNmNYWm5LNA?oc=5": {
+  "url": "https://apnews.com/article/maine-shrimp-climate-change-fishing-2fc7292358f6c57b2f15d07faf33fc15",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQS1TQnRZZEc5c2tvS01pRjNCX2hXeVVrNVVwcDRNbWdGQlRoT1o3VU9EU0w1bWEwMVlEOVZvUUYtQjRYcHpZN28wTW9DUGVCMU5kV2F0UFEtTklMSXJMUTdWakNHS2JUb204VnJ1anhfUW02ZWxiWHBGYjM5MFVGN1A4NUJRcEZ3V2JTZU5JWmc4ZVFsbDFVZGdn?oc=5": {
+  "url": "https://scripps.ucsd.edu/news/california-mystery-fish-changes-its-tune-during-marine-heat-wave",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQ3M3ZEVKOUVRVGEwd3EyRVZqUk1KUjdSUzNuNVNXSzhnSWh6NUhFSkdpR2IxdjdBTVdWNi1id3Y0Q0tOR0gydGdQZVdGRXFiMlJZcVpyMGp2eDl3c1M2dHZ1NnlaZmExTTlYbWJuaXNucHJiNkx2b2NleVgxUlZtTUJBSUJJbmZyN1A1TzlDNmlnLWVRRVpwTHpFMmJ4TFd2VW5ULQ?oc=5": {
+  "url": "https://current.fas.harvard.edu/stories/africas-savannas-are-disappearing-and-climate-isnt-only-factor",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUkxrVUFTQVlvdW5LZE42ckw0WDNsTVJVa1RKcEZZMnRpSWV5SDNEcWdhSkpSRmd0eDdoWXVRZmRodk5WZDVTV1BTSVdjMXJtQUNrdUdGU1ZYY3Z6Z0Q2aXQ3cnVHVzRsdGIwcWJNSEEtM2hSclRJMWo2cFprMEF1d0FOTQ?oc=5": {
+  "url": "https://scout.org/news/news/young-people-arent-waiting-act-climate-change",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMioAFBVV95cUxPX1A4ajNxSkdLdGd1RTlvWDUzVFduTlBMRWVCUHRWeFp6X3Z0RlUxNGgyV1FqeEF3Sk8tTUNRWTBvNzJzRVVabFFrbjlGNzFNR3VIbVlIS2wtbjlsU2VzTzEya2dKb0cwT3ZPdzBJZExPcEM5YUJEZ0lxOW41MWVXdVpKc1h3UEpnQm9mZ2FCRDdqX2ttaVAtbEV6aE45aU9O?oc=5": {
+  "url": "https://lareviewofbooks.org/article/ruins-lily-brooks-dalton-archaeology-cozy-postapocalypse-novel",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYWNsMF9ka1pjZDV2cTA3b0E4Q1p0U1M4NEptOWJRajZRU0sxRlBiVmlKYWlUMS1adHRoY2pJQ1M5aXgyaXBUUnVyTUtMYjBKUHdzU2tsY1ZJY1EzT29SSW1USnZyT0hVdWR1d0FDejREeGV3Wk5lbk5EM0tydWQ3X2lLNmpXZFByTlpLX3VwSjZrdzNiczBVYm9hb1ZHd1ktbFlOZFE0cWd0QdIBrwFBVV95cUxQTDZDcGVsSGpFQm1ISVZhSzZ1c1F1Wl83ZlFiTkNLR2Y2NUNrMnpFNm1vVjZDQVN4cUVrOVVTWlhBUENRNWZMbTduUTUtM1NxcExZenRvYk1FTF9vSk5OeEVGS1k4eEMyeDBmekZDdDk2akNTRXc2R1lLSE1HZkxZV3d1Nlowd0p3dFJmYWFVeDUxbEZfQTZMRUV3cG0tSVpLUGlOajVxaE9McExuei1v?oc=5": {
+  "url": "https://natlawreview.com/article/oregon-justices-recusal-highlights-judicial-impartiality-concerns-climate",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMiX0FVX3lxTE80WHFlak8zUDdCLVZsYURqRGhLcWN6ajRtN2pBQlhjZXFiSHdrcTdQOS1OSDVXQ1F2ckJ3UXV6OFdrOGMyU1dYQ1hna2dqLW00cXhwRmUtLWRqT1dOZzNr?oc=5": {
+  "url": "https://nature.com/articles/s43247-026-04343-9",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNkpzQk1Uc21uVzBvb1JyYWNjUW5sWUlFYm5raGpQc0p4QTUtR0ZncW1MOEF6bWtjRVhJcHFLTVFtY2hDdHZFM01MSVVPaGpsd0dkbnhKSnU4TTVhVndSQ016c0pJM2NuYnB1aWZSY3NUT1lFQTVnSGpBdDFiTi0yUEk5OGRoQlBlZkJCcVRnYVVLR2l6X09RUklrRUl0YnVna3c?oc=5": {
+  "url": "https://india.mongabay.com/2026/12/el-nino-puts-indias-climate-readiness-to-the-test-editors-review",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUXM4NlZnaVltS1QwTUVBVmlnTy16QTVzNFRZc3JJTlNkV1R1bEJqb09sMjJyUkp4NXJoaUtLY2ltT0JjRTdZc2ViemJTcEdLRVRiOFVkeTdJaTNMVkFjV0h3LUNySDNZeWU3ay1UTmlzeGFaZEc4V2xtQS1WaXZIOUpXdGVzZHpPSC0wMURyc1hMY0lSMHA2NGhDWlV5b21p?oc=5": {
+  "url": "https://slu.se/en/news/2026/12/trees-can-prepare-for-heatwaves-but-their-protection-has-limits",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcFlobm1FR2dGRHZfSTV6WHRickVXZ18teGIybWJUYWRhb1pBVEJJRzB2UlFVeUhzVjRUbTJ4aXZpLTJraURySjdOX05ib0tfMEdkLTNiVGd5SUh1UEdjb3dLS1p4UHBJYWdnTk9iaDF1d2Vpa1d1R3lOVVlzQTk0V1FOVWpKVk9xdzJPM01KcWJ5VUFCM2RscTF3S0o0QkRNdk9obllZM0l4MmpWV0g0SldPb0hmNi1Tam5j?oc=5": {
+  "url": "https://starcomnetwork.net/blog/2026/12/21/caribbean-again-warned-to-brace-for-severe-drought-and-extreme-heat-in-2027",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMizwFBVV95cUxNMDdnN0U5VkFuU3Qyb2RxenJxRENTUUdQaWFQVEhBVjJHZlhaVzlnYllYYVlTeGUtZHl0VkgtLVlmbVNuRjVvRGJLZ2dtZVVvMkd1WEdoNElKSWEyZTd5d1hiUmV6Q1VfLUdGbEU4c3RFOGM1VnNUel8wOWNyamxON18xSDFvRTBmY0lIdVFfVHRmZjFPLVdDbjJaQTRDZHlaWVowbW00Ym1idmdFek51WmRVcWs2cVBSa1R6T0pqSGhZSDJLYlJIbEhSelZ2ZW8?oc=5": {
+  "url": "https://breakingbelizenews.com/2026/12/21/agriculture-at-risk-strong-el-nino-threatens-prolonged-drought-and-extreme-heat-in-2027",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOEFVa3lsSGRneUVPUEtVYUI1cXpseTkzZDUxY1h0X3FhakYweFlpN01QaXA0dnExd1RlWU01dU9VVEVBVTFuOGk0SWF2Y2poZUFhRmlobVFxbEI5blZERzU4S3plRWRQQWpVSlNKa18zeWxvNG9wZ2hvd2c3c24wa1BSbnQ0N0xpaXV6dS1aRjhtMjlxMWpRemNQdkpDcTlJTEtUeG4wLWEzZw?oc=5": {
+  "url": "https://marketplace.org/story/2026/12/21/california-neighborhood-could-be-model-for-wildfireresilience",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTnRZUlFtc3Y5RldiSlRVamVveVpINlJsNVVpRVg5RTFRZlJkajl2eTlCbkZNVlFoSUQzYVg2NFhYYTJzT1lTOFQzV0VVZHdRcFRnTzNEc0JKeTJya3NzT2RpQV90YlQyY09uSkFmQ09yT2RzNXc4SVZOZmRWbU9Vb2E5NkFsbmk1RFdlUjFuWWNhclowWnZrVVVSS3Bic2oyZHNpMG1FdmxkaFVoV3JrNg?oc=5": {
+  "url": "https://wsj.com/pro/business-resilience/solar-powered-smoke-sensors-are-watching-out-for-wildfires-3097f281",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVHVtYXFmNWV5NUh2M2FCazFEbFd3X2FLNDlHZWQtd0RPcHJ0NE9DMXQyVEd3MWdBN0YyeS1mWl9TRVhsZ2U1ajMxajZjb29KRWpEbGdjTlBMYll6Q29aOGtWZmhfZ29mTUJVbUVYNTVyay11WDV2RkRtNkhYeU5tZ0d0VWsta0I1Tk0weHRtcWNDc2ZhQjgtd0RaNktXenJjU0hDLS1rcmR0M3htMFlQX2hxNzN6cTgxR05LdHRBZnM5LUZhSzMtS1lmenNTZU0?oc=5": {
+  "url": "https://9news.com/video/news/local/xcel-plans-power-shutoff-monday-to-reduce-wildfire-risk/73-a55b7822-4d53-438b-ba72-ff73f303cf92",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcFVFd3F3YUJWbmk2WS1qcWpTVmFJQ29heGZlNXRtVHNRR0VGMUdlWjRCNGxheUZpMkpEQ0JmcXFWVF9PX3dOTXFBMnU0QTFHZjNEV2pmV3JqbUx0VFpUWEZ4VHRCVkRqTXVlOC04T1pFMmF0dEVOMnJOTWZzeVpVNEJTQVRVOVRwMkhoYk14ZHh6TWhSRXRacEtFQkdleV9vSlJGblZqNA?oc=5": {
+  "url": "https://stonex.com/en-us/insights/panama-canal-drought-limits-transits-and-lifts-asia-freight-costs",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMizgFBVV95cUxNX2k0elp2bFhQdjBsTldEajgxX0dkTld1ZmNUU1VoTWJZSHBqSG03d1BFLXZoU0luVjVWWGdEejhxcnRRRVdsQkd2WFd3ODhkS2dQdHFlakwyaDFuZmFERmtwakRDQV9wMTV0Uk9FTVNJa2RxbHlJby1zZUJtOGY1MTdBUkJ6bGZXa1NodXliaG4xRVBiUnQ2c3RsRlhtc3Awdmpka3RkZUdLWGIwZi1zOVJNZGJMa3ZIY1Rzblk0eFkxejVsejFYYldvS2JUdw?oc=5": {
+  "url": "https://britannica.com/topic/How-can-stored-seeds-help-scientists-develop-crops-that-withstand-drought-disease-and-climate-change",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcVVQdHp3ZVV6Njkyai1HUl9IdXFEck94WGNOWGsza1BWTDl0T1o1Vm03c2xFNjBRSmFBTVdhQ01tZzB4NzY0aUUzR29FZ0stRHl1aTNnWXpDVmIwMkpseG1FVXRzS0dmdUNzRzd4Z0hMMjdvM19wb0lhdFA4VDhwV0RfaHlGS2tXVUhlMWFGa0l2VlZsODNYQ2JuTUFyVnBBVTZ5RmgzaEdablJ3V0R2TjNBOE9ZYmRLSllLUzVuTlZLU01wcTZSeA?oc=5": {
+  "url": "https://aquafeed.com/newsroom/news/el-ni%C3%B1o-could-worsen-drought-in-patagonia-and-increase-risks-for-chilean-aquaculture",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdXByNF9MNFdmNHl5V05zYXktYWpLd3JSLS1qR184WGNKRTNiamlqMldzRFQ5RnFQakNkTmk2UkEyMlVleFp4cDRRb3A3T0liRUV0VmdqSUJpZk8wRm9XSGx2RnVjbjVCVkxLNFJNekE4U1F1WmgtRTR6TnhILUtoRi1Ma0ZxNE1pVGlKa2dIZW9QWU93OTNXV0RMalNRcU9Oa2t4d0xlbWc5VGtPeHRPNTFFUG8tMzJ0X1JtbNIBzAFBVV95cUxNTEljYVBLbjk4ek5iTXZJNm5PWTJnRFBuTjliOERTakhaYmYya0hoVDJHc2pHUzRMYjYyMDBIZjZYeUV0RG5LM3hPVVd0a2U0Z2Exemp0b3pYT0pYd2pDMG10ckpTOGc3MzVBMTlMdUxuWldBaWZ6YjhEdUsyT0xHV2w5NE1hWUhoTUQ4NVp0cUQ2SUsyUDc2QlpOcjd2Z1cyYVJ1eXBBbTNkMzVYRzJSR1dCckFUQmtFbGUyZjkxUTkzMDdyYzJrdDZ1MUk?oc=5": {
+  "url": "https://usmuslims.com/netherlands-to-strengthen-national-control-over-water-management-to-tackle-climate-388502h.htm",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMirwFBVV95cUxPb3EtNGZ4b0ljZjFmbDNaWFNoNGFSa25oQVJ0T0RBVVFobG5sM2ZMTy1WeUlhd183ZjdQcUQwWTQ0b2E2RS0ya0xOU3JfMURTZVcyVjBlSkNwaEEzX2x0ckZQOGI1Qm1vY2ZyV3ZzS015VUtPY3ltbGVHcnlxNWYtaVJjNnkzSXlURFZ4dG5vc1Ztd0xZTXN6S2ZsV1BUdnBYSGZLSExOSHBTNm1WWjlj?oc=5": {
+  "url": "https://menafn.com/1112146736/Netherlands-Expands-Government-Oversight-Of-Water-Resources-Amid-Climate-Threats",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVWRqUFhjWnZuTWtYNTJYM2txV0hGWDB4amNrb2VTY2lwWDJwdk53YjlqN3JwWC1KbDgxNWhSMERjODVnY0ZmSEtTRXpaQXZ1alNlM1pwTFFaRjVpa0cwQzAtR0JlcGI3WlFyamZpYU5XX3U4amk0Mm5EdXJGeG9qWlRHXzFYS0lOQS1MMVBTMGN5SmZjVEZaMXVZbWLSAaIBQVVfeXFMTXF5VWZSa0xuWDJGSjVDTmNmZERoczJ3N0xKUmFzLVdHeEdlRzExN1JTMHNSNmdYS0VGY0Z2T1RFTmRQdkxfQVNmRWpPSm1qZGdrb2J2T2VZaGZGXzdKZ1M5MmVuN0ZGVUVtQmlFMUdyVjJ5OHVVMGdSTWozWjRNVVZuOURVRDBpQUF1dmVmWkZKenNKUEJoU1pld0FGRDM5VTF3?oc=5": {
+  "url": "https://english.mathrubhumi.com/news/world/ecuador-el-nino-floods-mudslides-san-vicente-pvlvz631",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNDhaWUk4T2NVQmZWV0ZXSUV6RHEzSHJzdV92dGxuRGlqUTZIYXdwc1R1OC1zZU9kRE9TR3Fncm05Z3B6OEJKQmdBTDFtN2szbFRoVXRkZS1VejZvcmp1R2JTSDVYQm5CbVNnZWlXYUpUWjNxc1pMNkduUU5hMUg4VDJSUEw0VDZlR0RidURMMFFXLUxUWkhpbl93?oc=5": {
+  "url": "https://thesun.ie/news/18092450/ireland-extreme-weather-risk-unprepared-flooding-heatwave",
+  "seen": "2026-12-21"
+ },
+ "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1cVAzUm9iQTdJeGNFVm9EdTQzMWQ5dVlnY29nN0djeUFoZWZQSGFwSXQyNGc5ZFN0clJlak9lNTJKVzBZMTFXamMycGlzZmtvc0NnMUkwa3NhcGFPb3VzWEdsYzZIa3Z5WmpObDVyWFhFcG1ycEE?oc=5": {
+  "url": "https://cwibc.co.id/en/el-nino-pacific-drought-south-america-floods",
+  "seen": "2026-12-21"
  }
 }
